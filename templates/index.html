@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Pathology Software</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<a href="/logout">Logout</a>
+
+<br><br>
+
+<h1>Pathology Laboratory Software</h1>
+
+<a href="/add_patient">Add New Patient</a>
+
+<table>
+    <tr>
+        <th>ID</th>
+        <th>Name</th>
+        <th>Age</th>
+        <th>Test</th>
+        <th>Date</th>
+        <th>Action</th>
+    </tr>
+
+    {% for p in patients %}
+    <tr>
+        <td>{{ p[0] }}</td>
+        <td>{{ p[1] }}</td>
+        <td>{{ p[2] }}</td>
+        <td>{{ p[5] }}</td>
+        <td>{{ p[7] }}</td>
+        <td>
+            <a href="/add_result/{{ p[0] }}">Add Result</a>
+            |
+            <a href="/report/{{ p[0] }}">View Report</a>
+        </td>
+    </tr>
+    {% endfor %}
+
+</table>
+
+</body>
+</html>

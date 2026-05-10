@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Lab Report</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<div class="report">
+
+<h1>ABC Pathology Laboratory</h1>
+
+<h2>Patient Report</h2>
+
+<p><b>Name:</b> {{ patient[1] }}</p>
+<p><b>Age:</b> {{ patient[2] }}</p>
+<p><b>Gender:</b> {{ patient[3] }}</p>
+<p><b>Test:</b> {{ patient[5] }}</p>
+
+<hr>
+
+<table>
+    <tr>
+        <th>Parameter</th>
+        <th>Result</th>
+        <th>Normal Range</th>
+    </tr>
+
+    <tr>
+        <td>Hemoglobin</td>
+        <td>{{ result[2] }}</td>
+        <td>13 - 17 g/dL</td>
+    </tr>
+
+    <tr>
+        <td>WBC</td>
+        <td>{{ result[3] }}</td>
+        <td>4000 - 11000</td>
+    </tr>
+
+    <tr>
+        <td>Platelets</td>
+        <td>{{ result[4] }}</td>
+        <td>1.5 - 4.5 lakh</td>
+    </tr>
+
+    <tr>
+        <td>Blood Sugar</td>
+        <td>{{ result[5] }}</td>
+        <td>70 - 110 mg/dL</td>
+    </tr>
+
+</table>
+
+<br><br>
+
+<p><b>Doctor Signature</b></p>
+
+</div>
+
+</body>
+</html>
